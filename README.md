@@ -1,24 +1,28 @@
-### Hi there 👋
+# Fannan Fauzan Fardhurohman
 
-I am, Fannan Fauzan Fardhurohman
+**Backend Developer at DOKU · GDG Bandung Organizer**
 
+> `▶ PLAYER PROFILE` &nbsp; `BACKEND ENGINEERING`
 
-# 💫 About Me:
-🤔 I'm Currently focusing on Back End Development.<br>🧑🏻‍💻 I’m currently working at DOKU As Back End Developer
+I build backend services with Java and Spring Boot. My public projects explore how services communicate, handle payments, and expose the metrics you need to debug them.
 
+[**LinkedIn**](https://linkedin.com/in/fannan-fauzan-fardhurohman/) · [**All repositories**](https://github.com/Fannan-Fauzan-Fardhurohman?tab=repositories)
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/fannan-fauzan-fardhurohman/) 
+## ◈ Loadout · Tech stack
 
-# 💻 Tech Stack:
-![Kotlin](https://img.shields.io/badge/kotlin-%230095D5.svg?style=for-the-badge&logo=kotlin&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![ANDROID](https://img.shields.io/badge/android-%2320232a.svg?style=for-the-badge&logo=android&logoColor=%a4c639) ![Spring](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Yarn](https://img.shields.io/badge/yarn-%232C8EBB.svg?style=for-the-badge&logo=yarn&logoColor=white) ![Apache](https://img.shields.io/badge/apache-%23D42029.svg?style=for-the-badge&logo=apache&logoColor=white) ![Apache Maven](https://img.shields.io/badge/Apache%20Maven-C71A36?style=for-the-badge&logo=Apache%20Maven&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=for-the-badge&logo=firebase) ![ElasticSearch](https://img.shields.io/badge/-ElasticSearch-005571?style=for-the-badge&logo=elasticsearch) ![LINUX](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+- **Backend** · Java, Spring Boot, Go
+- **Service integration** · REST APIs, RabbitMQ, gRPC
+- **Observability** · Spring Boot Actuator, Prometheus, Grafana
+- **Also explored** · Kotlin and Android
 
+## ▸ Quest log · Selected projects
 
+| Project | What you'll find |
+| --- | --- |
+| [**Spring Actuator Example**](https://github.com/Fannan-Fauzan-Fardhurohman/spring-actuator-example) | A simulated payment gateway and provider with health checks, Prometheus metrics, and Grafana. |
+| [**Spring Boot + PayPal**](https://github.com/Fannan-Fauzan-Fardhurohman/springboot3-paypal) | A practice project integrating PayPal with Spring Boot 3. |
+| [**Fiber Golang**](https://github.com/Fannan-Fauzan-Fardhurohman/Fiber-Golang) | An e-commerce backend that explores domain-driven design with Go and Fiber. |
 
+## ✦ Guild · GDG Bandung
 
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=fannan-fauzan-fardhurohman&theme=dark&hide_border=false&include_all_commits=false&count_private=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=fannan-fauzan-fardhurohman&theme=dark&layout=compact&exclude_lang=java+r)<br/>
----
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+I help organize developer events with [GDG Bandung](https://gdg.community.dev/gdg-bandung/). I also spoke at [NGABUILD](https://gdg.community.dev/events/details/google-gdg-bandung-presents-ngabuild-ngobrol-ngulik-build-something-1/), a community meetup in Bandung.
